@@ -13,7 +13,8 @@ load_dotenv()
 # Initialiser le client Anthropic
 client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
 MODEL = "claude-sonnet-4-6"
-#MODEL = "claude-haiku-4-5-20251001" moins chers -> 1$
+#MODEL = "claude-haiku-4-5-20251001" 
+#moins chers -> 1$
 # Import des prompts
 from prompts.templates import (
     prompt_generate,
